@@ -1,0 +1,64 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+
+.logo img {
+  width: 150px;
+}
+
+.gr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* Links */
+.links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin-left: 80px;
+  margin-bottom: 0 !important;
+}
+
+.links li {
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--text-dark);
+  transition: 0.3s;
+}
+
+.links li:hover {
+  color: var(--primary-color);
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  gap: 15px;
+  margin-left: 2rem;
+}
+
+.login {
+  padding: 8px 16px;
+  border: 1px solid var(--primary-color);
+  background: transparent;
+  color: var(--primary-color);
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+}
+
+.signup {
+  padding: 8px 16px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+}
+
+.signup:hover {
+  background-color: var(--secondary-color);
+}
