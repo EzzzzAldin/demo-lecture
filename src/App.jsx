@@ -1,12 +1,11 @@
 import "./App.css";
-import NavBar from "./components/Layout/Navbar/Navbar";
-import Home from "./pages/Home/Home";
+import Navbar from "./components/layouts/Navbar/Navbar";
 
 function App() {
   return (
     <>
-      <NavBar />
-      <Home />
+      <Navbar />
+      <h1>test</h1>
     </>
   );
 }
